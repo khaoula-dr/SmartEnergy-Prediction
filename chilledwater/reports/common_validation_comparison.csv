@@ -1,0 +1,6 @@
+Model,Validation MAE
+transformer_residual,29.03140703112089
+linear_regression,30.24698827720334
+transformer_initial,31.36075011168092
+random_forest,32.50123712904798
+xgboost,33.039676666259766
