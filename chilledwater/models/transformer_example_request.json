@@ -1,0 +1,994 @@
+{
+    "history": [
+        {
+            "timestamp": "2017-07-30T14:00:00.000",
+            "consumption": 360.167,
+            "airTemperature": 27.4
+        },
+        {
+            "timestamp": "2017-07-30T15:00:00.000",
+            "consumption": 362.592,
+            "airTemperature": 27.8
+        },
+        {
+            "timestamp": "2017-07-30T16:00:00.000",
+            "consumption": 369.7864,
+            "airTemperature": 28.1
+        },
+        {
+            "timestamp": "2017-07-30T17:00:00.000",
+            "consumption": 358.792,
+            "airTemperature": 28.0
+        },
+        {
+            "timestamp": "2017-07-30T18:00:00.000",
+            "consumption": 350.3642,
+            "airTemperature": 25.0
+        },
+        {
+            "timestamp": "2017-07-30T19:00:00.000",
+            "consumption": 349.3031,
+            "airTemperature": 22.9
+        },
+        {
+            "timestamp": "2017-07-30T20:00:00.000",
+            "consumption": 332.4919,
+            "airTemperature": 20.7
+        },
+        {
+            "timestamp": "2017-07-30T21:00:00.000",
+            "consumption": 316.0003,
+            "airTemperature": 19.8
+        },
+        {
+            "timestamp": "2017-07-30T22:00:00.000",
+            "consumption": 309.0002,
+            "airTemperature": 19.9
+        },
+        {
+            "timestamp": "2017-07-30T23:00:00.000",
+            "consumption": 284.6391,
+            "airTemperature": 18.9
+        },
+        {
+            "timestamp": "2017-07-31T00:00:00.000",
+            "consumption": 313.2725,
+            "airTemperature": 18.2
+        },
+        {
+            "timestamp": "2017-07-31T01:00:00.000",
+            "consumption": 295.0058,
+            "airTemperature": 17.5
+        },
+        {
+            "timestamp": "2017-07-31T02:00:00.000",
+            "consumption": 266.428,
+            "airTemperature": 16.1
+        },
+        {
+            "timestamp": "2017-07-31T03:00:00.000",
+            "consumption": 258.8363,
+            "airTemperature": 16.1
+        },
+        {
+            "timestamp": "2017-07-31T04:00:00.000",
+            "consumption": 236.9446,
+            "airTemperature": 16.0
+        },
+        {
+            "timestamp": "2017-07-31T05:00:00.000",
+            "consumption": 236.0057,
+            "airTemperature": 15.5
+        },
+        {
+            "timestamp": "2017-07-31T06:00:00.000",
+            "consumption": 265.828,
+            "airTemperature": 16.6
+        },
+        {
+            "timestamp": "2017-07-31T07:00:00.000",
+            "consumption": 321.128,
+            "airTemperature": 19.9
+        },
+        {
+            "timestamp": "2017-07-31T08:00:00.000",
+            "consumption": 351.6336,
+            "airTemperature": 21.2
+        },
+        {
+            "timestamp": "2017-07-31T09:00:00.000",
+            "consumption": 361.7892,
+            "airTemperature": 22.3
+        },
+        {
+            "timestamp": "2017-07-31T10:00:00.000",
+            "consumption": 380.067,
+            "airTemperature": 23.9
+        },
+        {
+            "timestamp": "2017-07-31T11:00:00.000",
+            "consumption": 391.8309,
+            "airTemperature": 24.5
+        },
+        {
+            "timestamp": "2017-07-31T12:00:00.000",
+            "consumption": 401.5698,
+            "airTemperature": 25.6
+        },
+        {
+            "timestamp": "2017-07-31T13:00:00.000",
+            "consumption": 407.2948,
+            "airTemperature": 25.6
+        },
+        {
+            "timestamp": "2017-07-31T14:00:00.000",
+            "consumption": 409.6142,
+            "airTemperature": 25.7
+        },
+        {
+            "timestamp": "2017-07-31T15:00:00.000",
+            "consumption": 411.8781,
+            "airTemperature": 26.5
+        },
+        {
+            "timestamp": "2017-07-31T16:00:00.000",
+            "consumption": 409.9781,
+            "airTemperature": 26.7
+        },
+        {
+            "timestamp": "2017-07-31T17:00:00.000",
+            "consumption": 396.8198,
+            "airTemperature": 26.4
+        },
+        {
+            "timestamp": "2017-07-31T18:00:00.000",
+            "consumption": 396.5087,
+            "airTemperature": 25.9
+        },
+        {
+            "timestamp": "2017-07-31T19:00:00.000",
+            "consumption": 386.8531,
+            "airTemperature": 24.9
+        },
+        {
+            "timestamp": "2017-07-31T20:00:00.000",
+            "consumption": 373.5059,
+            "airTemperature": 21.7
+        },
+        {
+            "timestamp": "2017-07-31T21:00:00.000",
+            "consumption": 362.4558,
+            "airTemperature": 20.9
+        },
+        {
+            "timestamp": "2017-07-31T22:00:00.000",
+            "consumption": 350.1114,
+            "airTemperature": 19.4
+        },
+        {
+            "timestamp": "2017-07-31T23:00:00.000",
+            "consumption": 341.6503,
+            "airTemperature": 18.1
+        },
+        {
+            "timestamp": "2017-08-01T00:00:00.000",
+            "consumption": 334.578,
+            "airTemperature": 16.8
+        },
+        {
+            "timestamp": "2017-08-01T01:00:00.000",
+            "consumption": 304.2752,
+            "airTemperature": 16.0
+        },
+        {
+            "timestamp": "2017-08-01T02:00:00.000",
+            "consumption": 291.3086,
+            "airTemperature": 15.0
+        },
+        {
+            "timestamp": "2017-08-01T03:00:00.000",
+            "consumption": 271.4669,
+            "airTemperature": 15.4
+        },
+        {
+            "timestamp": "2017-08-01T04:00:00.000",
+            "consumption": 247.3058,
+            "airTemperature": 14.4
+        },
+        {
+            "timestamp": "2017-08-01T05:00:00.000",
+            "consumption": 236.0919,
+            "airTemperature": 14.1
+        },
+        {
+            "timestamp": "2017-08-01T06:00:00.000",
+            "consumption": 266.6835,
+            "airTemperature": 16.6
+        },
+        {
+            "timestamp": "2017-08-01T07:00:00.000",
+            "consumption": 328.3197,
+            "airTemperature": 19.1
+        },
+        {
+            "timestamp": "2017-08-01T08:00:00.000",
+            "consumption": 358.0586,
+            "airTemperature": 21.4
+        },
+        {
+            "timestamp": "2017-08-01T09:00:00.000",
+            "consumption": 373.4447,
+            "airTemperature": 23.3
+        },
+        {
+            "timestamp": "2017-08-01T10:00:00.000",
+            "consumption": 376.2809,
+            "airTemperature": 24.5
+        },
+        {
+            "timestamp": "2017-08-01T11:00:00.000",
+            "consumption": 394.2753,
+            "airTemperature": 25.7
+        },
+        {
+            "timestamp": "2017-08-01T12:00:00.000",
+            "consumption": 399.6587,
+            "airTemperature": 26.8
+        },
+        {
+            "timestamp": "2017-08-01T13:00:00.000",
+            "consumption": 402.6448,
+            "airTemperature": 27.2
+        },
+        {
+            "timestamp": "2017-08-01T14:00:00.000",
+            "consumption": 404.1587,
+            "airTemperature": 28.0
+        },
+        {
+            "timestamp": "2017-08-01T15:00:00.000",
+            "consumption": 407.1392,
+            "airTemperature": 28.6
+        },
+        {
+            "timestamp": "2017-08-01T16:00:00.000",
+            "consumption": 404.642,
+            "airTemperature": 28.2
+        },
+        {
+            "timestamp": "2017-08-01T17:00:00.000",
+            "consumption": 398.8503,
+            "airTemperature": 27.8
+        },
+        {
+            "timestamp": "2017-08-01T18:00:00.000",
+            "consumption": 399.0614,
+            "airTemperature": 27.4
+        },
+        {
+            "timestamp": "2017-08-01T19:00:00.000",
+            "consumption": 391.0086,
+            "airTemperature": 25.8
+        },
+        {
+            "timestamp": "2017-08-01T20:00:00.000",
+            "consumption": 375.5697,
+            "airTemperature": 23.5
+        },
+        {
+            "timestamp": "2017-08-01T21:00:00.000",
+            "consumption": 368.9559,
+            "airTemperature": 21.8
+        },
+        {
+            "timestamp": "2017-08-01T22:00:00.000",
+            "consumption": 369.442,
+            "airTemperature": 22.0
+        },
+        {
+            "timestamp": "2017-08-01T23:00:00.000",
+            "consumption": 361.5392,
+            "airTemperature": 21.2
+        },
+        {
+            "timestamp": "2017-08-02T00:00:00.000",
+            "consumption": 356.8947,
+            "airTemperature": 21.4
+        },
+        {
+            "timestamp": "2017-08-02T01:00:00.000",
+            "consumption": 354.3503,
+            "airTemperature": 21.0
+        },
+        {
+            "timestamp": "2017-08-02T02:00:00.000",
+            "consumption": 359.4642,
+            "airTemperature": 19.6
+        },
+        {
+            "timestamp": "2017-08-02T03:00:00.000",
+            "consumption": 359.167,
+            "airTemperature": 19.3
+        },
+        {
+            "timestamp": "2017-08-02T04:00:00.000",
+            "consumption": 360.192,
+            "airTemperature": 18.4
+        },
+        {
+            "timestamp": "2017-08-02T05:00:00.000",
+            "consumption": 356.1503,
+            "airTemperature": 18.7
+        },
+        {
+            "timestamp": "2017-08-02T06:00:00.000",
+            "consumption": 354.8308,
+            "airTemperature": 19.5
+        },
+        {
+            "timestamp": "2017-08-02T07:00:00.000",
+            "consumption": 363.7392,
+            "airTemperature": 21.3
+        },
+        {
+            "timestamp": "2017-08-02T08:00:00.000",
+            "consumption": 383.942,
+            "airTemperature": 22.5
+        },
+        {
+            "timestamp": "2017-08-02T09:00:00.000",
+            "consumption": 398.8864,
+            "airTemperature": 23.5
+        },
+        {
+            "timestamp": "2017-08-02T10:00:00.000",
+            "consumption": 407.8364,
+            "airTemperature": 26.4
+        },
+        {
+            "timestamp": "2017-08-02T11:00:00.000",
+            "consumption": 416.8753,
+            "airTemperature": 27.3
+        },
+        {
+            "timestamp": "2017-08-02T12:00:00.000",
+            "consumption": 419.1059,
+            "airTemperature": 27.6
+        },
+        {
+            "timestamp": "2017-08-02T13:00:00.000",
+            "consumption": 420.4531,
+            "airTemperature": 28.9
+        },
+        {
+            "timestamp": "2017-08-02T14:00:00.000",
+            "consumption": 425.9503,
+            "airTemperature": 29.6
+        },
+        {
+            "timestamp": "2017-08-02T15:00:00.000",
+            "consumption": 428.217,
+            "airTemperature": 29.0
+        },
+        {
+            "timestamp": "2017-08-02T16:00:00.000",
+            "consumption": 430.5698,
+            "airTemperature": 29.4
+        },
+        {
+            "timestamp": "2017-08-02T17:00:00.000",
+            "consumption": 411.9448,
+            "airTemperature": 27.8
+        },
+        {
+            "timestamp": "2017-08-02T18:00:00.000",
+            "consumption": 375.4614,
+            "airTemperature": 20.9
+        },
+        {
+            "timestamp": "2017-08-02T19:00:00.000",
+            "consumption": 365.1892,
+            "airTemperature": 21.6
+        },
+        {
+            "timestamp": "2017-08-02T20:00:00.000",
+            "consumption": 372.5725,
+            "airTemperature": 20.2
+        },
+        {
+            "timestamp": "2017-08-02T21:00:00.000",
+            "consumption": 368.4503,
+            "airTemperature": 19.1
+        },
+        {
+            "timestamp": "2017-08-02T22:00:00.000",
+            "consumption": 358.2975,
+            "airTemperature": 20.1
+        },
+        {
+            "timestamp": "2017-08-02T23:00:00.000",
+            "consumption": 352.5031,
+            "airTemperature": 19.5
+        },
+        {
+            "timestamp": "2017-08-03T00:00:00.000",
+            "consumption": 356.4003,
+            "airTemperature": 18.8
+        },
+        {
+            "timestamp": "2017-08-03T01:00:00.000",
+            "consumption": 350.1558,
+            "airTemperature": 19.1
+        },
+        {
+            "timestamp": "2017-08-03T02:00:00.000",
+            "consumption": 342.8864,
+            "airTemperature": 18.9
+        },
+        {
+            "timestamp": "2017-08-03T03:00:00.000",
+            "consumption": 340.8475,
+            "airTemperature": 17.9
+        },
+        {
+            "timestamp": "2017-08-03T04:00:00.000",
+            "consumption": 343.3142,
+            "airTemperature": 17.9
+        },
+        {
+            "timestamp": "2017-08-03T05:00:00.000",
+            "consumption": 335.7086,
+            "airTemperature": 17.6
+        },
+        {
+            "timestamp": "2017-08-03T06:00:00.000",
+            "consumption": 346.5586,
+            "airTemperature": 18.6
+        },
+        {
+            "timestamp": "2017-08-03T07:00:00.000",
+            "consumption": 344.8725,
+            "airTemperature": 19.6
+        },
+        {
+            "timestamp": "2017-08-03T08:00:00.000",
+            "consumption": 351.8058,
+            "airTemperature": 20.6
+        },
+        {
+            "timestamp": "2017-08-03T09:00:00.000",
+            "consumption": 366.467,
+            "airTemperature": 21.1
+        },
+        {
+            "timestamp": "2017-08-03T10:00:00.000",
+            "consumption": 376.1086,
+            "airTemperature": 21.6
+        },
+        {
+            "timestamp": "2017-08-03T11:00:00.000",
+            "consumption": 383.8503,
+            "airTemperature": 22.6
+        },
+        {
+            "timestamp": "2017-08-03T12:00:00.000",
+            "consumption": 392.2836,
+            "airTemperature": 23.6
+        },
+        {
+            "timestamp": "2017-08-03T13:00:00.000",
+            "consumption": 402.2059,
+            "airTemperature": 24.0
+        },
+        {
+            "timestamp": "2017-08-03T14:00:00.000",
+            "consumption": 406.7837,
+            "airTemperature": 24.2
+        },
+        {
+            "timestamp": "2017-08-03T15:00:00.000",
+            "consumption": 408.2892,
+            "airTemperature": 24.8
+        },
+        {
+            "timestamp": "2017-08-03T16:00:00.000",
+            "consumption": 405.5198,
+            "airTemperature": 25.2
+        },
+        {
+            "timestamp": "2017-08-03T17:00:00.000",
+            "consumption": 396.267,
+            "airTemperature": 24.9
+        },
+        {
+            "timestamp": "2017-08-03T18:00:00.000",
+            "consumption": 393.3309,
+            "airTemperature": 24.3
+        },
+        {
+            "timestamp": "2017-08-03T19:00:00.000",
+            "consumption": 372.017,
+            "airTemperature": 23.3
+        },
+        {
+            "timestamp": "2017-08-03T20:00:00.000",
+            "consumption": 367.8253,
+            "airTemperature": 21.8
+        },
+        {
+            "timestamp": "2017-08-03T21:00:00.000",
+            "consumption": 364.7614,
+            "airTemperature": 21.1
+        },
+        {
+            "timestamp": "2017-08-03T22:00:00.000",
+            "consumption": 358.8753,
+            "airTemperature": 20.3
+        },
+        {
+            "timestamp": "2017-08-03T23:00:00.000",
+            "consumption": 353.8753,
+            "airTemperature": 19.8
+        },
+        {
+            "timestamp": "2017-08-04T00:00:00.000",
+            "consumption": 350.1086,
+            "airTemperature": 19.6
+        },
+        {
+            "timestamp": "2017-08-04T01:00:00.000",
+            "consumption": 353.3114,
+            "airTemperature": 19.0
+        },
+        {
+            "timestamp": "2017-08-04T02:00:00.000",
+            "consumption": 355.4392,
+            "airTemperature": 19.0
+        },
+        {
+            "timestamp": "2017-08-04T03:00:00.000",
+            "consumption": 349.5586,
+            "airTemperature": 18.7
+        },
+        {
+            "timestamp": "2017-08-04T04:00:00.000",
+            "consumption": 342.9169,
+            "airTemperature": 18.2
+        },
+        {
+            "timestamp": "2017-08-04T05:00:00.000",
+            "consumption": 340.8975,
+            "airTemperature": 18.1
+        },
+        {
+            "timestamp": "2017-08-04T06:00:00.000",
+            "consumption": 330.2114,
+            "airTemperature": 18.4
+        },
+        {
+            "timestamp": "2017-08-04T07:00:00.000",
+            "consumption": 335.8447,
+            "airTemperature": 18.9
+        },
+        {
+            "timestamp": "2017-08-04T08:00:00.000",
+            "consumption": 348.4669,
+            "airTemperature": 19.7
+        },
+        {
+            "timestamp": "2017-08-04T09:00:00.000",
+            "consumption": 351.8058,
+            "airTemperature": 21.1
+        },
+        {
+            "timestamp": "2017-08-04T10:00:00.000",
+            "consumption": 381.0225,
+            "airTemperature": 23.3
+        },
+        {
+            "timestamp": "2017-08-04T11:00:00.000",
+            "consumption": 384.9309,
+            "airTemperature": 24.8
+        },
+        {
+            "timestamp": "2017-08-04T12:00:00.000",
+            "consumption": 387.0225,
+            "airTemperature": 25.0
+        },
+        {
+            "timestamp": "2017-08-04T13:00:00.000",
+            "consumption": 393.2448,
+            "airTemperature": 25.9
+        },
+        {
+            "timestamp": "2017-08-04T14:00:00.000",
+            "consumption": 399.8503,
+            "airTemperature": 26.5
+        },
+        {
+            "timestamp": "2017-08-04T15:00:00.000",
+            "consumption": 403.817,
+            "airTemperature": 27.5
+        },
+        {
+            "timestamp": "2017-08-04T16:00:00.000",
+            "consumption": 404.2503,
+            "airTemperature": 27.6
+        },
+        {
+            "timestamp": "2017-08-04T17:00:00.000",
+            "consumption": 395.9031,
+            "airTemperature": 27.3
+        },
+        {
+            "timestamp": "2017-08-04T18:00:00.000",
+            "consumption": 380.0392,
+            "airTemperature": 24.8
+        },
+        {
+            "timestamp": "2017-08-04T19:00:00.000",
+            "consumption": 370.7781,
+            "airTemperature": 22.8
+        },
+        {
+            "timestamp": "2017-08-04T20:00:00.000",
+            "consumption": 364.642,
+            "airTemperature": 22.2
+        },
+        {
+            "timestamp": "2017-08-04T21:00:00.000",
+            "consumption": 358.017,
+            "airTemperature": 21.5
+        },
+        {
+            "timestamp": "2017-08-04T22:00:00.000",
+            "consumption": 350.1447,
+            "airTemperature": 20.2
+        },
+        {
+            "timestamp": "2017-08-04T23:00:00.000",
+            "consumption": 348.3419,
+            "airTemperature": 19.9
+        },
+        {
+            "timestamp": "2017-08-05T00:00:00.000",
+            "consumption": 341.6725,
+            "airTemperature": 19.9
+        },
+        {
+            "timestamp": "2017-08-05T01:00:00.000",
+            "consumption": 336.2836,
+            "airTemperature": 19.5
+        },
+        {
+            "timestamp": "2017-08-05T02:00:00.000",
+            "consumption": 334.3808,
+            "airTemperature": 19.2
+        },
+        {
+            "timestamp": "2017-08-05T03:00:00.000",
+            "consumption": 332.9697,
+            "airTemperature": 18.5
+        },
+        {
+            "timestamp": "2017-08-05T04:00:00.000",
+            "consumption": 321.9364,
+            "airTemperature": 19.2
+        },
+        {
+            "timestamp": "2017-08-05T05:00:00.000",
+            "consumption": 303.0864,
+            "airTemperature": 17.8
+        },
+        {
+            "timestamp": "2017-08-05T06:00:00.000",
+            "consumption": 300.7697,
+            "airTemperature": 17.7
+        },
+        {
+            "timestamp": "2017-08-05T07:00:00.000",
+            "consumption": 319.1808,
+            "airTemperature": 18.7
+        },
+        {
+            "timestamp": "2017-08-05T08:00:00.000",
+            "consumption": 326.6003,
+            "airTemperature": 19.8
+        },
+        {
+            "timestamp": "2017-08-05T09:00:00.000",
+            "consumption": 333.9169,
+            "airTemperature": 20.9
+        },
+        {
+            "timestamp": "2017-08-05T10:00:00.000",
+            "consumption": 340.0669,
+            "airTemperature": 20.7
+        },
+        {
+            "timestamp": "2017-08-05T11:00:00.000",
+            "consumption": 350.3114,
+            "airTemperature": 21.6
+        },
+        {
+            "timestamp": "2017-08-05T12:00:00.000",
+            "consumption": 350.0586,
+            "airTemperature": 21.6
+        },
+        {
+            "timestamp": "2017-08-05T13:00:00.000",
+            "consumption": 351.1808,
+            "airTemperature": 21.2
+        },
+        {
+            "timestamp": "2017-08-05T14:00:00.000",
+            "consumption": 352.3614,
+            "airTemperature": 22.2
+        },
+        {
+            "timestamp": "2017-08-05T15:00:00.000",
+            "consumption": 343.0308,
+            "airTemperature": 22.4
+        },
+        {
+            "timestamp": "2017-08-05T16:00:00.000",
+            "consumption": 337.5003,
+            "airTemperature": 18.8
+        },
+        {
+            "timestamp": "2017-08-05T17:00:00.000",
+            "consumption": 334.1336,
+            "airTemperature": 19.5
+        },
+        {
+            "timestamp": "2017-08-05T18:00:00.000",
+            "consumption": 322.9919,
+            "airTemperature": 19.9
+        },
+        {
+            "timestamp": "2017-08-05T19:00:00.000",
+            "consumption": 301.6641,
+            "airTemperature": 19.0
+        },
+        {
+            "timestamp": "2017-08-05T20:00:00.000",
+            "consumption": 282.0502,
+            "airTemperature": 17.9
+        },
+        {
+            "timestamp": "2017-08-05T21:00:00.000",
+            "consumption": 244.4669,
+            "airTemperature": 17.2
+        },
+        {
+            "timestamp": "2017-08-05T22:00:00.000",
+            "consumption": 211.5141,
+            "airTemperature": 15.5
+        },
+        {
+            "timestamp": "2017-08-05T23:00:00.000",
+            "consumption": 177.8585,
+            "airTemperature": 14.8
+        },
+        {
+            "timestamp": "2017-08-06T00:00:00.000",
+            "consumption": 164.4279,
+            "airTemperature": 14.4
+        },
+        {
+            "timestamp": "2017-08-06T01:00:00.000",
+            "consumption": 163.3112,
+            "airTemperature": 14.2
+        },
+        {
+            "timestamp": "2017-08-06T02:00:00.000",
+            "consumption": 159.0223,
+            "airTemperature": 13.4
+        },
+        {
+            "timestamp": "2017-08-06T03:00:00.000",
+            "consumption": 157.8612,
+            "airTemperature": 13.1
+        },
+        {
+            "timestamp": "2017-08-06T04:00:00.000",
+            "consumption": 161.7112,
+            "airTemperature": 13.1
+        },
+        {
+            "timestamp": "2017-08-06T05:00:00.000",
+            "consumption": 159.714,
+            "airTemperature": 12.6
+        },
+        {
+            "timestamp": "2017-08-06T06:00:00.000",
+            "consumption": 169.5335,
+            "airTemperature": 13.6
+        },
+        {
+            "timestamp": "2017-08-06T07:00:00.000",
+            "consumption": 177.0363,
+            "airTemperature": 13.5
+        },
+        {
+            "timestamp": "2017-08-06T08:00:00.000",
+            "consumption": 244.4974,
+            "airTemperature": 14.7
+        },
+        {
+            "timestamp": "2017-08-06T09:00:00.000",
+            "consumption": 261.3808,
+            "airTemperature": 16.9
+        },
+        {
+            "timestamp": "2017-08-06T10:00:00.000",
+            "consumption": 276.2891,
+            "airTemperature": 17.8
+        },
+        {
+            "timestamp": "2017-08-06T11:00:00.000",
+            "consumption": 301.5447,
+            "airTemperature": 18.0
+        },
+        {
+            "timestamp": "2017-08-06T12:00:00.000",
+            "consumption": 292.3947,
+            "airTemperature": 18.5
+        },
+        {
+            "timestamp": "2017-08-06T13:00:00.000",
+            "consumption": 307.3419,
+            "airTemperature": 19.4
+        },
+        {
+            "timestamp": "2017-08-06T14:00:00.000",
+            "consumption": 320.1947,
+            "airTemperature": 20.2
+        },
+        {
+            "timestamp": "2017-08-06T15:00:00.000",
+            "consumption": 326.8058,
+            "airTemperature": 20.6
+        },
+        {
+            "timestamp": "2017-08-06T16:00:00.000",
+            "consumption": 325.3447,
+            "airTemperature": 21.1
+        },
+        {
+            "timestamp": "2017-08-06T17:00:00.000",
+            "consumption": 324.7475,
+            "airTemperature": 20.8
+        },
+        {
+            "timestamp": "2017-08-06T18:00:00.000",
+            "consumption": 319.8308,
+            "airTemperature": 20.3
+        },
+        {
+            "timestamp": "2017-08-06T19:00:00.000",
+            "consumption": 304.6808,
+            "airTemperature": 18.8
+        },
+        {
+            "timestamp": "2017-08-06T20:00:00.000",
+            "consumption": 280.1974,
+            "airTemperature": 17.6
+        },
+        {
+            "timestamp": "2017-08-06T21:00:00.000",
+            "consumption": 244.4724,
+            "airTemperature": 17.1
+        },
+        {
+            "timestamp": "2017-08-06T22:00:00.000",
+            "consumption": 224.3641,
+            "airTemperature": 16.6
+        },
+        {
+            "timestamp": "2017-08-06T23:00:00.000",
+            "consumption": 207.0807,
+            "airTemperature": 15.4
+        },
+        {
+            "timestamp": "2017-08-07T00:00:00.000",
+            "consumption": 181.9529,
+            "airTemperature": 14.7
+        },
+        {
+            "timestamp": "2017-08-07T01:00:00.000",
+            "consumption": 163.1557,
+            "airTemperature": 13.7
+        },
+        {
+            "timestamp": "2017-08-07T02:00:00.000",
+            "consumption": 158.5251,
+            "airTemperature": 13.4
+        },
+        {
+            "timestamp": "2017-08-07T03:00:00.000",
+            "consumption": 158.9529,
+            "airTemperature": 13.0
+        },
+        {
+            "timestamp": "2017-08-07T04:00:00.000",
+            "consumption": 153.0696,
+            "airTemperature": 12.7
+        },
+        {
+            "timestamp": "2017-08-07T05:00:00.000",
+            "consumption": 154.7557,
+            "airTemperature": 12.9
+        },
+        {
+            "timestamp": "2017-08-07T06:00:00.000",
+            "consumption": 161.3529,
+            "airTemperature": 13.5
+        },
+        {
+            "timestamp": "2017-08-07T07:00:00.000",
+            "consumption": 185.0835,
+            "airTemperature": 14.0
+        },
+        {
+            "timestamp": "2017-08-07T08:00:00.000",
+            "consumption": 194.7252,
+            "airTemperature": 15.1
+        },
+        {
+            "timestamp": "2017-08-07T09:00:00.000",
+            "consumption": 200.5363,
+            "airTemperature": 15.6
+        },
+        {
+            "timestamp": "2017-08-07T10:00:00.000",
+            "consumption": 225.1807,
+            "airTemperature": 17.3
+        },
+        {
+            "timestamp": "2017-08-07T11:00:00.000",
+            "consumption": 263.4169,
+            "airTemperature": 18.4
+        },
+        {
+            "timestamp": "2017-08-07T12:00:00.000",
+            "consumption": 286.1002,
+            "airTemperature": 19.3
+        },
+        {
+            "timestamp": "2017-08-07T13:00:00.000",
+            "consumption": 308.7002,
+            "airTemperature": 20.4
+        },
+        {
+            "timestamp": "2017-08-07T14:00:00.000",
+            "consumption": 315.0725,
+            "airTemperature": 21.1
+        },
+        {
+            "timestamp": "2017-08-07T15:00:00.000",
+            "consumption": 304.1947,
+            "airTemperature": 21.6
+        },
+        {
+            "timestamp": "2017-08-07T16:00:00.000",
+            "consumption": 309.8864,
+            "airTemperature": 21.3
+        },
+        {
+            "timestamp": "2017-08-07T17:00:00.000",
+            "consumption": 277.7697,
+            "airTemperature": 20.0
+        },
+        {
+            "timestamp": "2017-08-07T18:00:00.000",
+            "consumption": 266.2641,
+            "airTemperature": 19.4
+        },
+        {
+            "timestamp": "2017-08-07T19:00:00.000",
+            "consumption": 236.6919,
+            "airTemperature": 18.7
+        }
+    ]
+}

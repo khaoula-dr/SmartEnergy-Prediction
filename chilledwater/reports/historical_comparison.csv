@@ -1,0 +1,4 @@
+Model,"Validation MAE (15, historique)","Validation MAE (25, historique)","Test MAE (15, historique)","Test MAE (25, historique)"
+Linear Regression,38.2272,23.0746,26.5966,16.9186
+Random Forest,30.4751,24.7424,19.0919,15.365
+XGBoost,28.2099,23.1583,18.8434,15.5751

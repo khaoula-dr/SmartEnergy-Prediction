@@ -1,0 +1,24 @@
+{
+    "building": "Moose_education_Ricardo",
+    "energy_type": "chilledwater",
+    "recommended_model": "transformer_residual",
+    "available_models": [
+        "linear_regression",
+        "random_forest",
+        "xgboost",
+        "transformer_residual"
+    ],
+    "selection_metric": "Common Validation MAE",
+    "forecasting_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "transformer_history_hours": 198,
+    "classical_history_hours": 175,
+    "sequence_length": 24,
+    "number_of_features": 25
+}
